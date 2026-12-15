@@ -1,2 +1,2 @@
 # advent-calendar
-advent calendar website for christmas
+personal advent calendar website for christmas
