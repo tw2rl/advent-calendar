@@ -49,7 +49,7 @@ body {
 
 #dText {
     overflow: hidden;
-    font-size: clamp(30px, 10vmin, 80px); 
+    font-size: clamp(30px, 5vmin, 80px); 
     font-family: Georgia, 'Times New Roman', Times, serif;
     text-align: center;
     color: white;
