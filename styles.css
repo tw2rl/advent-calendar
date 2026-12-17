@@ -1,0 +1,59 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100vw;
+    height: 100dvh;
+    touch-action: manipulation;
+    user-select: none;
+}
+
+.hidden {
+    display: none;
+}
+
+.BG {
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: -1
+}
+
+/* BACKGROUND OF CHAPTER 0: TUTORIAL */
+.bg0 {
+    background-image: url(assets/background.png)
+}
+
+.unfocBG {
+    filter: brightness(35%)
+}
+
+#dialogueBox {
+    position: fixed;
+    display: flex;
+    inset: 0;
+    margin-top: 2.5dvh;
+    justify-content: center;
+    align-items: center;
+    height: 85dvh;
+    width: 100vw;
+    background-image: url(assets/dBox.png);
+    background-size: cover;
+    z-index: 10;
+    border: .5vw, black, double;
+}
+
+#dText {
+    overflow: hidden;
+    font-size: clamp(30px, 10vmin, 80px); 
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color: white;
+    line-height: 15vmin;
+    -webkit-text-stroke: .7vmin  black;
+    paint-order: stroke fill;
+}
