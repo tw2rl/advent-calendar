@@ -96,7 +96,7 @@ body {
     z-index: 20;
 }
 
-#chapterNum {
+#chapterInfo {
     margin-top: 30dvh;
     overflow: hidden;
     font-size: clamp(30px, 5vmin, 80px); 
@@ -123,4 +123,29 @@ body {
 #m1 {
     background-image: url("assets/background.png");
     background-size: cover;
+}
+
+#shapeBox {
+    display: flex;
+    margin-top: 2.5dvh;
+    justify-content: center;
+    align-items: center;
+    height: 17vmin;
+    z-index: 21;
+}
+
+.shape {
+    aspect-ratio: 1/1;
+}
+
+.triangle {
+    background-image: url("assets/greenTriangle.png");
+}
+
+.circle {
+    background-image: url("assets/blueCircle.png");
+}
+
+.rectangle {
+    background-image: url("assets/redRectangle.png");
 }

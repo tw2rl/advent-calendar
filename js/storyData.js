@@ -16,8 +16,23 @@ export let storyIndex = {
     7: 0
 }
 
+export let giftShapes = {
+    0: ["rectangle", "triangle", "circle"],
+    1: "",
+    2: "",
+    3: "",
+    4: "",
+    5: "",
+    6: "",
+    7: ""
+}
+
 export function incrementIndex(chapter) {
     storyIndex[chapter]++;
+}
+
+export function resetIndex(chapter) {
+    storyIndex[chapter] = 0;
 }
 
 export function selectChapter(chapter) {
@@ -29,6 +44,7 @@ export const CHP0 = {
     1: ["wait", "_ACT"],
     2: ["Seal", "Hello"],
     3: ["Seal", "I'm the seal."],
+    4: ["endChapter", "_ACT"]
 }
 
 export const CHAPTERS = {
