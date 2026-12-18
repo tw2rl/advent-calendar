@@ -15,7 +15,7 @@ body {
     display: none;
 }
 
-.BG {
+#BG {
     position: fixed;
     inset: 0;
     background-size: cover;
