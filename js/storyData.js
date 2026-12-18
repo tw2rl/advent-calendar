@@ -1,4 +1,4 @@
-export let gameMode = "dialogue";
+export let gameMode = "menu";
 export let curChapter = 0;
 
 export function changeMode(mode) {
@@ -25,12 +25,13 @@ export function selectChapter(chapter) {
 }
 
 export const CHP0 = {
-    0: ["Seal", "Hello"],
-    1: ["Seal", "I'm the seal."],
-    2: ["wait", "_ACT"]
+    0: ["startChapter", "_ACT"],
+    1: ["wait", "_ACT"],
+    2: ["Seal", "Hello"],
+    3: ["Seal", "I'm the seal."],
 }
 
-const CHAPTERS = {
+export const CHAPTERS = {
     0: "Tutorial",
     1: "day 1 chapter name",
     2: "",

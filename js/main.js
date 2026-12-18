@@ -1,9 +1,8 @@
-import { storyIndex, CHP0, changeMode, incrementIndex, gameMode, curChapter } from "./storyData.js";
+import { storyIndex, CHP0, changeMode, incrementIndex, gameMode, curChapter, selectChapter } from "./storyData.js";
 import { startActivity } from "./activities.js";
 
-function story(chapter) {
+export function story(chapter) {
     let index = storyIndex[chapter];
-    incrementIndex(chapter);
     switch(chapter) {
         case 0:
             progress(CHP0, index);
@@ -31,6 +30,21 @@ function progress(chapterActs, index) {
 
 document.addEventListener("click", (e) => {
     if(gameMode === "dialogue") {
+        incrementIndex(curChapter);
         story(curChapter);
     }
 })
+
+document.getElementById("m1").onclick = function() {
+    document.getElementById("BG").classList.add("bg0")
+    document.getElementById("BG").classList.remove("menu")
+    document.getElementById("menuBG").classList.add("hidden")
+    document.getElementById("m2").classList.add("hidden")
+    document.getElementById("m3").classList.add("hidden")
+    document.getElementById("m4").classList.add("hidden")
+    document.getElementById("m5").classList.add("hidden")
+    document.getElementById("m6").classList.add("hidden")
+    document.getElementById("m7").classList.add("hidden")
+    selectChapter(0);
+    story(0); //change to 1 later
+}

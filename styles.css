@@ -12,7 +12,7 @@ body {
 }
 
 .hidden {
-    display: none;
+    display: none !important;
 }
 
 #BG {
@@ -20,16 +20,20 @@ body {
     inset: 0;
     background-size: cover;
     background-position: center;
-    z-index: -1
+    z-index: -1;
 }
 
 /* BACKGROUND OF CHAPTER 0: TUTORIAL */
 .bg0 {
-    background-image: url(assets/background.png)
+    background-image: url(assets/background.png);
+}
+
+.menu {
+    background-image: url(assets/menuBG.png);
 }
 
 .unfocBG {
-    filter: brightness(35%)
+    filter: brightness(35%);
 }
 
 #dialogueBox {
@@ -44,7 +48,7 @@ body {
     background-image: url(assets/dBox.png);
     background-size: cover;
     z-index: 10;
-    border: .5vw, black, double;
+    border: .5vw black double;
 }
 
 #dText {
@@ -56,4 +60,67 @@ body {
     line-height: 15vmin;
     -webkit-text-stroke: .7vmin  black;
     paint-order: stroke fill;
+}
+
+#menuBG {
+    position: fixed;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: max-content;
+    align-content: center;
+    gap: 2.5vmin;
+    inset: 3vmin;
+    background-color: rgb(32, 31, 31);
+    z-index: 5;
+}
+
+@media (orientation: landscape) {
+    #menuBG {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.chapterSelector {
+    aspect-ratio: 1 / 1;
+    padding: 2vmin;
+    background-color: rgb(170, 45, 45);
+    z-index: 6;
+}
+
+#startend {
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-color: black;
+    z-index: 20;
+}
+
+#chapterNum {
+    margin-top: 30dvh;
+    overflow: hidden;
+    font-size: clamp(30px, 5vmin, 80px); 
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color: white;
+    line-height: 15vmin;
+    -webkit-text-stroke: .7vmin  black;
+    paint-order: stroke fill;
+}
+
+#clickToContinue {
+    margin-top: 40dvh;
+    overflow: hidden;
+    font-size: clamp(30px, 5vmin, 80px); 
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color: white;
+    line-height: 15vmin;
+    -webkit-text-stroke: .7vmin  black;
+    paint-order: stroke fill;
+}
+
+#m1 {
+    background-image: url("assets/background.png");
+    background-size: cover;
 }
