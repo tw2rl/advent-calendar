@@ -23,7 +23,7 @@ function wait() {
 function startChapter() {
     document.getElementById("startend").classList.remove("hidden");
     document.getElementById("chapterInfo").classList.remove("hidden");
-    document.getElementById("chapterInfo").textContent = `Chapter ${curChapter}: ${CHAPTERS[curChapter]}`
+    document.getElementById("chapterInfo").textContent = `Peatükk ${curChapter}: ${CHAPTERS[curChapter]}`
     document.getElementById("clickToContinue").classList.remove("hidden");
     document.getElementById("startend").addEventListener("click", (e) => {
         e.stopPropagation();
@@ -37,26 +37,34 @@ function startChapter() {
 
 function endChapter() {
     document.getElementById("startend").classList.remove("hidden");
-    document.getElementById("chapterInfo").classList.remove("hidden");
-    document.getElementById("chapterInfo").textContent = `Chapter ${curChapter}: ${CHAPTERS[curChapter]} COMPLETE!`
-    document.getElementById("shapeBox").classList.remove("hidden");
-    document.getElementsByClassName("shape").classList.remove("hidden");
-    shapes = document.getElementsByClassName("shape").classList.remove("hidden");
-    shapes[0].classList.add(giftShapes[curChapter][0]);
-    shapes[0].classList.add(giftShapes[curChapter][1]);
-    shapes[0].classList.add(giftShapes[curChapter][2]);
     document.getElementById("clickToContinue").classList.remove("hidden");
+    document.getElementById("chapterInfo").classList.remove("hidden");
+    document.getElementById("chapterInfo").textContent = `Peatükk ${curChapter}: ${CHAPTERS[curChapter]} TEHTUD!`;
+    document.getElementById("shapeBox").classList.remove("hidden");
+    const shapes = document.getElementsByClassName("shape")
+    let i = 0;
+    for (const shape of shapes) {
+        shape.classList.remove("hidden");
+        shape.classList.add(giftShapes[curChapter][i])
+        i++;
+    }
+    i = 0;
     document.getElementById("startend").addEventListener("click", (e) => {
         e.stopPropagation();
         document.getElementById("startend").classList.add("hidden");
         document.getElementById("chapterInfo").classList.add("hidden");  
         document.getElementById("clickToContinue").classList.add("hidden");
         document.getElementById("shapeBox").classList.add("hidden");
-        document.getElementsByClassName("shape").classList.add("hidden");
+        for (const shape of shapes) {
+        shape.classList.add("hidden");
+        shape.classList.remove(giftShapes[curChapter][i])
+        i++;
+    }
         resetIndex(curChapter);
         document.getElementById("BG").classList.remove("bg0");
         document.getElementById("BG").classList.add("menu");
         document.getElementById("menuBG").classList.remove("hidden");
+        document.getElementById("m1").classList.remove("hidden");
         document.getElementById("m2").classList.remove("hidden");
         document.getElementById("m3").classList.remove("hidden");
         document.getElementById("m4").classList.remove("hidden");
