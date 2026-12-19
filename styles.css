@@ -216,3 +216,23 @@ body {
 .sysSpeaker {
     background-image: url("assets/System.png");
 }
+
+#confirmBox {
+    position: fixed;
+    bottom: 1vmin;
+    right: 1vmin;
+    background-size: contain;
+    background-image: url("assets/confirm.png");
+    margin: 1dvh;
+    width: 25dvh;
+    height: 25dvh;
+    border: .3vw black solid;
+}
+
+#inputScreen {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: 50;
+    touch-action: none;
+}
