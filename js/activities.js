@@ -272,6 +272,7 @@ async function multipleChoice() {
         dText.classList.remove("hidden");
         dText.textContent = "Mida on vaja, et stabilisaatorid oleksid korras?";
         await sleep(2000);
+
         dBox.classList.add("hidden");
         dText.classList.add("hidden");
         mc1.textContent = "Kombinatsioon on õige.";
