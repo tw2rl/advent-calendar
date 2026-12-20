@@ -36,6 +36,26 @@ body {
     background-image: url(assets/chp2.png);
 }
 
+.bg3 {
+    background-image: url(assets/chp3.png);
+}
+
+.bg4 {
+    background-image: url(assets/chp2.png);
+}
+
+.bg5 {
+    background-image: url(assets/chp2.png);
+}
+
+.bg6 {
+    background-image: url(assets/chp2.png);
+}
+
+.bg7 {
+    background-image: url(assets/chp2.png);
+}
+
 .menu {
     background-image: url(assets/menuBG.png);
 }
@@ -140,7 +160,7 @@ body {
 }
 
 #m3 {
-    background-image: url("assets/unfinished.png");
+    background-image: url("assets/chp3.png");
     background-size: cover;
 }
 
@@ -235,4 +255,39 @@ body {
     height: 100%;
     z-index: 50;
     touch-action: none;
+}
+
+.multipleChoice {
+    overflow: hidden;
+    padding-inline: 1vmin;
+    font-size: clamp(30px, 5vmin, 80px); 
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color: white;
+    line-height: 15vmin;
+    -webkit-text-stroke: .7vmin  black;
+    paint-order: stroke fill;
+    width: 80vw;
+    height: 25dvh;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-image: url("assets/dBox.png");
+    border: .3vw black solid;
+    left: 10vw;
+
+}
+
+#mc1 {
+    position: fixed;
+    top: 5dvh;
+}
+
+#mc2 {
+    position: fixed;
+    top: 35dvh;
+}
+
+#mc3 {
+    position: fixed;
+    bottom: 10dvh;
 }

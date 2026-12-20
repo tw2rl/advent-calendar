@@ -19,11 +19,18 @@ export async function startActivity(activity) {
         case "inputDirection":
             inputDirection();
             break;
+        case "multipleChoice":
+            multipleChoice();
+            break;
     }
 }
 
 function wait() {
     return new Promise(resolve => setTimeout(resolve, 1000));
+}
+
+function sleep(ms) {
+    return new Promise(resolve => setTimeout(resolve, ms));
 }
 
 function startChapter() {
@@ -168,6 +175,135 @@ function inputDirection() {
 function endACT() {
     incrementIndex(curChapter);
     story(curChapter);
+}
+
+async function multipleChoice() {
+    let a1, a2, a3, a4, d1, d2, d3, d4 = false
+    const dBox = document.getElementById("dialogueBox");
+    const dText = document.getElementById("dText");
+    const mc1 = document.getElementById("mc1");
+    const mc2 = document.getElementById("mc2");
+    const mc3 = document.getElementById("mc3");
+    let i = 0;
+    mc1.onclick = (e) => {
+            if(i === 0) {
+                a1 = false;
+                d1 = true;
+            }
+            else if(i === 1) {
+                a2 = false;
+                d2 = true;
+            }
+            else if(i === 2) {
+                a3 = true;
+                d3 = true;
+            }
+            else if(i === 3) {
+                a4 = true;
+                d4 = true;
+            }
+        }
+        mc2.onclick = (e) => {
+            if(i === 0) {
+                a1 = false;
+                d1 = true;
+            }
+            else if(i === 1) {
+                a2 = true;
+                d2 = true;
+            }
+            else if(i === 2) {
+                a3 = false;
+                d3 = true;
+            }
+            else if(i === 3) {
+                a4 = false;
+                d4 = true;
+            }
+        }
+        mc3.onclick = (e) => {
+            if(i === 0) {
+                a1 = true;
+                d1 = true;
+            }
+            else if(i === 1) {
+                a2 = false;
+                d2 = true;
+            }
+            else if(i === 2) {
+                a3 = false;
+                d3 = true;
+            }
+            else if(i === 3) {
+                a4 = false;
+                d4 = true;
+            }
+        }
+    let done = false;
+    if(done === false) {
+        dBox.classList.remove("hidden");
+        dText.classList.remove("hidden");
+        dText.textContent = "Mis on raami kuju?";
+        await sleep(2000);
+        dBox.classList.add("hidden");
+        dText.classList.add("hidden");
+        mc1.classList.remove("hidden");
+        mc2.classList.remove("hidden");
+        mc3.classList.remove("hidden");
+        mc1.textContent = "Ruut"
+        mc2.textContent = "Ring"
+        mc3.textContent = "Kaar"
+        await sleep(5000);
+        i++;
+
+        dBox.classList.remove("hidden");
+        dText.classList.remove("hidden");
+        dText.textContent = "Mis on piisavalt tugev toiteallikas?";
+        await sleep(2000);
+        dBox.classList.add("hidden");
+        dText.classList.add("hidden");
+        mc1.textContent = "Söegeneraator";
+        mc2.textContent = "Ilkanoomiumreaktor";
+        mc3.textContent = "Tuumareaktor";
+        await sleep(5000);
+        i++;
+
+        dBox.classList.remove("hidden");
+        dText.classList.remove("hidden");
+        dText.textContent = "Mida on vaja, et stabilisaatorid oleksid korras?";
+        await sleep(2000);
+        dBox.classList.add("hidden");
+        dText.classList.add("hidden");
+        mc1.textContent = "Kombinatsioon on õige.";
+        mc2.textContent = "Õige kuju.";
+        mc3.textContent = "Piisavalt uued.";
+        await sleep(5000);
+        i++;
+
+        dBox.classList.remove("hidden");
+        dText.classList.remove("hidden");
+        dText.textContent = "Mis on õige käivitusmehhanism?";
+        await sleep(2000);
+        dBox.classList.add("hidden");
+        dText.classList.add("hidden");
+        mc1.textContent = "Nupp";
+        mc2.textContent = "Häälepõhine mehhanism";
+        mc3.textContent = "Automaatne";
+        await sleep(5000);
+
+        if(a1 === true && a2 === true && a3 === true && a4 === true) {
+            done = true;
+            mc1.classList.add("hidden");
+            mc2.classList.add("hidden");
+            mc3.classList.add("hidden");
+            endACT();
+        }
+        else {
+            a1, a2, a3, a4 = false;
+            d1, d2, d3, d4 = false;
+
+        }
+    }
 }
 
 //MAP PUZZLE: WWWWDSSDWW

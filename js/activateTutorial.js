@@ -1,7 +1,7 @@
 import { setUpChapter, story } from "./main.js";
 import { selectChapter } from "./storyData.js";
 
-const activated = true;
+const activated = false;
 
 if(activated === true) {
     setUpChapter();
