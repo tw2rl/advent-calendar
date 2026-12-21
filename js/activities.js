@@ -22,6 +22,9 @@ export async function startActivity(activity) {
         case "multipleChoice":
             multipleChoice();
             break;
+        case "spam":
+            spam();
+            break;
     }
 }
 
@@ -303,6 +306,24 @@ async function multipleChoice() {
             a1, a2, a3, a4 = false;
             d1, d2, d3, d4 = false;
 
+        }
+    }
+}
+
+function spam() {
+    const button = document.getElementById("mc2");
+    button.classList.remove("hidden");
+
+    let i = 25;
+    button.textContent = `${i}`;
+
+    button.onclick = (e) => {
+        i--;
+        button.textContent = `${i}`;
+        if(i === 0) {
+            button.classList.add("hidden");
+            endACT();
+            button.onclick = null;
         }
     }
 }

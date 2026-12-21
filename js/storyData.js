@@ -174,9 +174,31 @@ export const CHP3 = {
 export const CHP4 = {
     0: ["startChapter", "_ACT"],
     1: ["wait", "_ACT"],
-    2: ["Seal", "Hello"],
-    3: ["Seal", "I'm the seal."],
-    4: ["endChapter", "_ACT"]
+    2: ["Seal", "Hei! Sa oled lõpuks ärkvel. Ma olen juba mitu tundi ootanud."],
+    3: ["Seal", "Meil on palju teha, seega alustame kohe!"],
+    4: ["Seal", "Proovime täna portaali raami korda saada."],
+    5: ["Seal", "Tundub, et see vajab palju füüsilist tööd..."],
+    6: ["Seal", "Seega, ma olen nii kena ja luban sul selle töö teha!"],
+    7: ["Seal", "Ma niikaua teen sama tähtsat tööd: otsin mugavama magamiskoha!"],
+    8: ["Seal", "Mida paremini ma saan magada, seda rohkem ma saan järgmistel päevadel aidata."],
+    9: ["Seal", "Noh, hakka pihta! Kõik portaali endised tükid tunduvad siin kõrval olevat seega vähemalt me ei pea ise midagi uut valmistama."],
+    10: ["SYS", "Vajuta nuppu, kuni number muutub nulliks, et portaali raam korda teha."],
+    11: ["spam", "_ACT"],
+    12: ["wait", "_ACT"],
+    13: ["Seal", "Vägev! Sellega on esimene tükk küljes. Lihtsalt kolm veel teha!"],
+    14: ["spam", "_ACT"],
+    15: ["wait", "_ACT"],
+    16: ["Seal", "Hästi! Ainult kaks veel!"],
+    17: ["spam", "_ACT"],
+    18: ["wait", "_ACT"],
+    19: ["Seal", "Ainult üks veel!"],
+    20: ["spam", "_ACT"],
+    21: ["wait", "_ACT"],
+    22: ["Seal", "Tead, sa oled ikka päris hea füüsilises töös. Ma hoian seda tulevikuks meeles."],
+    23: ["Seal", "Ja portaali raam ongi valmis. See on vist piisavalt tööd tänaseks."],
+    24: ["Seal", "Ma leidsin ka uue magamiskoha, seega me mõlemad tegutsesime täna edukalt!"],
+    25: ["Seal", "Jätkame homme!"],
+    26: ["endChapter", "_ACT"]
 }
 
 export const CHP5 = {
@@ -208,7 +230,7 @@ export const CHAPTERS = { /*UK, Germany, Finland, Russia, Norway, US, Greenland,
     1: "Der Anfang",
     2: "Ylitä kuilu",
     3: "Собрать разведданные",
-    4: "",
+    4: "Følg tegningen",
     5: "",
     6: "",
     7: ""
