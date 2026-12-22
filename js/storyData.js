@@ -204,9 +204,33 @@ export const CHP4 = {
 export const CHP5 = {
     0: ["startChapter", "_ACT"],
     1: ["wait", "_ACT"],
-    2: ["Seal", "Hello"],
-    3: ["Seal", "I'm the seal."],
-    4: ["endChapter", "_ACT"]
+    2: ["NAR", "Ärgates, sa näed, et su kaaslane Hüljes ei ole veel ärganud."],
+    3: ["NAR", "Kuid, lähemalt uurides sa näed, et ta kõrval on maas paberitükk tekstiga."],
+    4: ["NAR", "Sa hakkad seda lugema."],
+    5: ["Seal", "\"Maas eij jaka tännäna hurkama, etst puuksima tjännaa kovimtusmihansmismi kurta teegma.\""],
+    6: ["NAR", "Tundub, et ta ei oska ka kirjutada. Lõpuks sa saad aru mida ta tahtis öelda."],
+    7: ["Seal", "\"Ma ei hakka täna ärkama, sest peaksime täna käivitusmehhanismi korda tegema.\""],
+    8: ["Seal", "\"Nupp selle jaoks on portaali kõrval. See on mitmes tükis.\""],
+    9: ["Seal", "\"Tee see palun korda, et me saaksime homme hakata toiteallikat otsima.\""],
+    10: ["Seal", "\"Ma kirjutasin siia üles juhised, kuidas nuppu parandada.\""],
+    11: ["Seal", "\"Ei taha jätta mulje, et ma ei tee üldse mitte midagi.\""],
+    12: ["Seal", "\"Jäta meelde: →↑↓→→↑←←↓↓↓→↑→↓\""],
+    13: ["NAR", "Sa jätad meedle selle kombinatsiooni ja kõnnid nupu juurde, et see korda teha, sest Hüljes kindlasti seda ei plaani teha."],
+    14: ["NAR", "Nupu tükid on kõik laiali."],
+    15: ["NAR", "Sa korjad need kokku ja hakkad neid üksteise külge asetama."],
+    16: ["inputDirection5", "_ACT"],
+    17: ["NAR", "Nupu tükid on nüüd õigesti paigutatud."],
+    18: ["NAR", "Nüüd on ainult vaja need kokku lüüa."],
+    19: ["spamBig", "_ACT"],
+    20: ["wait", "_ACT"],
+    21: ["NAR", "Kord veel."],
+    22: ["spamBig", "_ACT"],
+    23: ["wait", "_ACT"],
+    24: ["NAR", "Ja nupp ongi valmis."],
+    25: ["NAR", "Nüüd tuleb ainult loota, et Hüljes homme ikka ka kaasa aitab."],
+    26: ["endChapter", "_ACT"]
+
+    
 }
 
 export const CHP6 = {
@@ -231,7 +255,7 @@ export const CHAPTERS = { /*UK, Germany, Finland, Russia, Norway, US, Greenland,
     2: "Ylitä kuilu",
     3: "Собрать разведданные",
     4: "Følg tegningen",
-    5: "",
+    5: "Knappi aaqqissuutikkit",
     6: "",
     7: ""
 }

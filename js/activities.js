@@ -25,6 +25,12 @@ export async function startActivity(activity) {
         case "spam":
             spam();
             break;
+        case "spamBig":
+            spamBig();
+            break;
+        case "inputDirection5":
+            inputDirection5();
+            break;
     }
 }
 
@@ -318,6 +324,101 @@ function spam() {
     button.textContent = `${i}`;
 
     button.onclick = (e) => {
+        e.stopPropagation();
+        i--;
+        button.textContent = `${i}`;
+        if(i === 0) {
+            button.classList.add("hidden");
+            endACT();
+            button.onclick = null;
+        }
+    }
+}
+
+function inputDirection5() {
+    const CORRECT = "→↓↑←←↓→→→↑→↓↓←↑";
+    let answer = "";
+    const touch = document.getElementById("inputScreen");
+    const BG = document.getElementById("BG");
+    const textBackground = document.getElementById("dialogueBox");
+    const text = document.getElementById("dText");
+    let startX = null;
+    let startY = null;
+
+    textBackground.classList.remove("hidden");
+    text.classList.remove("hidden");
+    BG.classList.add("unfocBG");
+    touch.classList.remove("hidden");
+
+    text.textContent = "";
+
+    touch.onpointerdown = (e) => {
+        e.stopPropagation();
+        startX = e.clientX;
+        startY = e.clientY;
+    }
+    
+    touch.onpointerup = (e) => {
+        e.stopPropagation();
+        if (startX === null || startY === null) return;
+        let dX = e.clientX - startX;
+        let dY = e.clientY - startY;
+        const minDist = 50;
+
+        if (Math.hypot(dX, dY) < minDist) return;
+        const dir = Math.abs(dX) > Math.abs(dY);
+        if(dir) {
+            if(dX > 0) {
+                answer += "→";
+            }
+            else {
+                answer += "←";
+            }
+        }
+        else {
+            if(dY < 0) {
+                answer += "↑";
+            }
+            else {
+                answer += "↓";
+            }
+        }
+        dText.textContent = answer;
+
+        if(answer.length === CORRECT.length) {
+            if(answer === CORRECT) {
+            touch.onpointerdown = null;
+            touch.onpointerup = null;
+            let startX = null;
+            let startY = null;
+            textBackground.classList.add("hidden");
+            text.classList.add("hidden");
+            BG.classList.remove("unfocBG");
+            touch.classList.add("hidden");
+            endACT();
+            }
+            else {
+            answer = "";
+            dText.textContent = "See ei tundu sulle õige. Tundub, et Hüljes tegi oma kombinatsioonis vea. Õige tundub olevat: →↓↑←←↓→→→↑→↓↓←↑.";
+            }
+        }
+    }
+
+    touch.onclick = (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+    }
+}
+
+function spamBig() {
+    const button = document.getElementById("mc2");
+    button.classList.remove("hidden");
+
+    let i = 100;
+    button.textContent = `${i}`;
+
+    button.onclick = (e) => {
+        e.stopPropagation();
         i--;
         button.textContent = `${i}`;
         if(i === 0) {

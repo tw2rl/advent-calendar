@@ -43,6 +43,7 @@ function progress(chapterActs, index) {
         document.getElementById("speaker").classList.remove("sealSpeaker");
         document.getElementById("speaker").classList.remove("swanSpeaker");
         document.getElementById("speaker").classList.remove("sysSpeaker");
+        document.getElementById("speaker").classList.remove("narSpeaker");
 
         startActivity(step[0]);
     }
@@ -64,6 +65,9 @@ function progress(chapterActs, index) {
             case "SYS":
                 document.getElementById("speaker").classList.add("sysSpeaker");
                 break;
+            case "NAR":
+                document.getElementById("speaker").classList.add("narSpeaker");
+                break;
         }
     }
 }
@@ -73,6 +77,7 @@ document.addEventListener("click", (e) => {
         document.getElementById("speaker").classList.remove("sealSpeaker");
         document.getElementById("speaker").classList.remove("swanSpeaker");
         document.getElementById("speaker").classList.remove("sysSpeaker");
+        document.getElementById("speaker").classList.remove("narSpeaker");
         incrementIndex(curChapter);
         story(curChapter);
     }
@@ -116,4 +121,11 @@ document.getElementById("m4").onclick = function() {
     document.getElementById("BG").classList.add("bg4");    
     selectChapter(4);
     story(4);
+}
+
+document.getElementById("m5").onclick = function() {
+    setUpChapter();
+    document.getElementById("BG").classList.add("bg5");    
+    selectChapter(5);
+    story(5);
 }

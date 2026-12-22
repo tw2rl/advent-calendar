@@ -45,7 +45,7 @@ body {
 }
 
 .bg5 {
-    background-image: url(assets/chp2.png);
+    background-image: url(assets/chp5.png);
 }
 
 .bg6 {
@@ -170,7 +170,7 @@ body {
 }
 
 #m5 {
-    background-image: url("assets/unfinished.png");
+    background-image: url("assets/chp5.png");
     background-size: cover;
 }
 
@@ -235,6 +235,10 @@ body {
 
 .sysSpeaker {
     background-image: url("assets/System.png");
+}
+
+.narSpeaker {
+    background-image: url("assets/Narrator.png");
 }
 
 #confirmBox {
