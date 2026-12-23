@@ -49,7 +49,7 @@ body {
 }
 
 .bg6 {
-    background-image: url(assets/chp2.png);
+    background-image: url(assets/chp6.png);
 }
 
 .bg7 {
@@ -175,7 +175,7 @@ body {
 }
 
 #m6 {
-    background-image: url("assets/unfinished.png");
+    background-image: url("assets/chp6.png");
     background-size: cover;
 }
 
