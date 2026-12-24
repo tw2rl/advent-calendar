@@ -136,3 +136,10 @@ document.getElementById("m6").onclick = function() {
     selectChapter(6);
     story(6);
 }
+
+document.getElementById("m7").onclick = function() {
+    setUpChapter();
+    document.getElementById("BG").classList.add("bg7");    
+    selectChapter(7);
+    story(7);
+}

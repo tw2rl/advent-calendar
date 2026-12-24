@@ -53,7 +53,7 @@ body {
 }
 
 .bg7 {
-    background-image: url(assets/chp2.png);
+    background-image: url(assets/chp7.png);
 }
 
 .menu {
@@ -180,7 +180,7 @@ body {
 }
 
 #m7 {
-    background-image: url("assets/unfinished.png");
+    background-image: url("assets/chp7.png");
     background-size: cover;
 }
 
