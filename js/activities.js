@@ -34,6 +34,9 @@ export async function startActivity(activity) {
         case "inputDirection7":
             inputDirection7();
             break;
+        case "portalAnim":
+            portalAnim();
+            break;
     }
 }
 
@@ -505,6 +508,28 @@ function spamBig() {
             button.onclick = null;
         }
     }
+}
+
+async function portalAnim() {
+    const BG = document.getElementById("BG");
+    const VIDEO = document.getElementById("portalVideo");
+    BG.classList.add("videoBG");
+    await sleep(3000);
+    VIDEO.classList.remove("hidden");
+    VIDEO.currentTime = 0;
+    try {
+        await VIDEO.play();
+    }
+    catch (err) {
+        console.warn("Playback blocked", err);
+    }
+
+    VIDEO.addEventListener("ended", async (e) => {
+        VIDEO.classList.add("hidden");
+        await sleep(3000);
+        BG.classList.remove("videoBG");
+        endACT();
+    })
 }
 
 //MAP PUZZLE: WWWWDSSDWW
