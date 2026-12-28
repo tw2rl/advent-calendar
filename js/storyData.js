@@ -363,3 +363,5 @@ export const CHAPTERS = { /*UK, Germany, Finland, Russia, Norway, US, Greenland,
     6: "The reactor",
     7: "Einstein-Rosen sild"
 }
+
+//TERE
